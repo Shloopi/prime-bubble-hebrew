@@ -1,0 +1,412 @@
+.layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.actionBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.actionPill,
+.actionPillActive {
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(121, 205, 255, 0.14);
+  background: rgba(64, 143, 205, 0.08);
+  color: var(--muted);
+  cursor: pointer;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.actionPill:hover,
+.actionPillActive {
+  color: var(--text);
+  border-color: rgba(121, 205, 255, 0.34);
+  background: rgba(80, 168, 230, 0.16);
+  transform: translateY(-1px);
+}
+
+.workspace {
+  min-height: clamp(380px, 58vh, 540px);
+}
+
+.tag {
+  display: inline-flex;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: rgba(99, 198, 255, 0.12);
+  color: var(--primary);
+}
+
+.requestLayout,
+.requestLayoutSingle,
+.resetLayout {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.95fr) minmax(0, 1.1fr);
+  gap: 1rem;
+  min-height: 100%;
+  align-items: stretch;
+}
+
+.requestLayoutSingle {
+  grid-template-columns: 1fr;
+}
+
+.reasonPanel,
+.resetHero,
+.formPanel,
+.secretPanel {
+  padding: 1.1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(121, 205, 255, 0.14);
+  background:
+    radial-gradient(circle at top right, rgba(122, 214, 255, 0.12), transparent 40%),
+    rgba(75, 165, 229, 0.08);
+}
+
+.reasonPanel,
+.resetHero {
+  display: grid;
+  align-content: start;
+}
+
+.reasonPanel {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 18% 24%, rgba(221, 248, 255, 0.2), transparent 16%),
+    radial-gradient(circle at 82% 18%, rgba(132, 219, 255, 0.18), transparent 20%),
+    radial-gradient(circle at 78% 82%, rgba(78, 184, 244, 0.16), transparent 22%),
+    linear-gradient(165deg, rgba(10, 29, 62, 0.96), rgba(20, 91, 154, 0.24));
+}
+
+.reasonPanel::before,
+.reasonPanel::after {
+  content: "";
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+  border: 1px solid rgba(176, 234, 255, 0.22);
+  background:
+    radial-gradient(circle at 32% 30%, rgba(241, 252, 255, 0.9), rgba(145, 221, 255, 0.22) 42%, rgba(32, 126, 194, 0.12) 76%);
+}
+
+.reasonPanel::before {
+  width: 94px;
+  height: 94px;
+  top: -20px;
+  right: -18px;
+  opacity: 0.34;
+}
+
+.reasonPanel::after {
+  width: 58px;
+  height: 58px;
+  bottom: 18px;
+  left: -8px;
+  opacity: 0.28;
+}
+
+.resetEyebrow {
+  display: inline-block;
+  margin-bottom: 0.55rem;
+  color: var(--primary);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.resetHero h3 {
+  margin: 0 0 0.65rem;
+  font-size: 1.15rem;
+}
+
+.resetHero p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.formPanel {
+  display: grid;
+  align-content: start;
+}
+
+.reasonTextarea {
+  min-height: 100%;
+  resize: none;
+  overflow-y: auto;
+  position: relative;
+  z-index: 1;
+  font-family:
+    "Segoe UI",
+    "Rubik",
+    "Noto Sans Hebrew",
+    Arial,
+    sans-serif;
+  font-size: 1.04rem;
+  line-height: 1.7;
+  text-align: start;
+  unicode-bidi: plaintext;
+  border-radius: 22px;
+  border-color: rgba(142, 222, 255, 0.24);
+  background:
+    radial-gradient(circle at top right, rgba(158, 231, 255, 0.1), transparent 35%),
+    rgba(2, 13, 30, 0.58);
+  box-shadow:
+    inset 0 1px 0 rgba(231, 248, 255, 0.08),
+    0 12px 26px rgba(5, 31, 60, 0.18);
+}
+
+.reasonTextarea::placeholder {
+  color: rgba(198, 232, 245, 0.56);
+}
+
+.reasonTextarea::-webkit-scrollbar {
+  width: 10px;
+}
+
+.reasonTextarea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.reasonTextarea::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(180deg, rgba(169, 234, 255, 0.72), rgba(57, 159, 230, 0.72)) padding-box;
+}
+
+.requestNotes {
+  margin-top: 1rem;
+}
+
+.requestNotes span {
+  display: inline-block;
+  margin-bottom: 0.45rem;
+  color: var(--text);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.requestNotes ul {
+  margin: 0;
+  padding-left: 1rem;
+  color: var(--muted);
+  display: grid;
+  gap: 0.45rem;
+}
+
+.fieldGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  align-items: end;
+}
+
+.lookupShell {
+  grid-column: 1 / -1;
+  position: relative;
+  display: grid;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.lookupLabel {
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+
+.lookupTrigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  padding: 0.92rem 1rem;
+  border-radius: 18px;
+  border: 1px solid rgba(129, 209, 255, 0.18);
+  background: rgba(3, 13, 29, 0.64);
+  color: var(--text);
+  cursor: pointer;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.lookupTrigger:hover,
+.lookupTrigger[aria-expanded="true"] {
+  border-color: rgba(129, 209, 255, 0.55);
+  box-shadow: 0 0 0 4px rgba(63, 151, 224, 0.12);
+}
+
+.lookupValue,
+.lookupPlaceholder {
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.lookupPlaceholder {
+  color: rgba(198, 232, 245, 0.56);
+}
+
+.lookupChevron,
+.lookupChevronOpen {
+  width: 12px;
+  height: 12px;
+  border-right: 2px solid rgba(198, 232, 245, 0.72);
+  border-bottom: 2px solid rgba(198, 232, 245, 0.72);
+  transform: rotate(45deg);
+  transition: transform 160ms ease;
+  flex: none;
+}
+
+.lookupChevronOpen {
+  transform: rotate(225deg);
+}
+
+.lookupDropdown {
+  position: absolute;
+  top: calc(100% + 0.55rem);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: grid;
+  gap: 0.85rem;
+  padding: 1.1rem;
+  border-radius: 20px;
+  border: 1px solid rgba(121, 205, 255, 0.14);
+  background:
+    radial-gradient(circle at top right, rgba(122, 214, 255, 0.12), transparent 38%),
+    rgba(6, 20, 42, 0.98);
+  box-shadow: 0 24px 44px rgba(0, 0, 0, 0.28);
+  max-height: min(310px, 40vh);
+  overflow: hidden;
+}
+
+.lookupField {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.lookupField span,
+.lookupMeta span {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.lookupField input {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(129, 209, 255, 0.18);
+  background: rgba(3, 13, 29, 0.64);
+  color: var(--text);
+  padding: 0.92rem 1rem;
+  outline: none;
+  font: inherit;
+}
+
+.lookupField input:focus {
+  border-color: rgba(129, 209, 255, 0.55);
+  box-shadow: 0 0 0 4px rgba(63, 151, 224, 0.18);
+}
+
+.lookupMeta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.lookupResults {
+  display: grid;
+  gap: 0.6rem;
+  max-height: min(190px, 24vh);
+  overflow-y: auto;
+  padding-right: 0.3rem;
+}
+
+.lookupOption,
+.lookupOptionActive {
+  text-align: left;
+  width: 100%;
+  padding: 0.85rem 0.95rem;
+  border-radius: 16px;
+  border: 1px solid rgba(121, 205, 255, 0.14);
+  background: rgba(64, 143, 205, 0.08);
+  color: var(--text);
+  cursor: pointer;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    transform 160ms ease;
+}
+
+.lookupOption:hover,
+.lookupOptionActive {
+  border-color: rgba(121, 205, 255, 0.34);
+  background: rgba(80, 168, 230, 0.16);
+  transform: translateY(-1px);
+}
+
+.lookupEmpty,
+.lookupError {
+  color: var(--muted);
+}
+
+.lookupError {
+  margin: 0;
+  color: var(--danger);
+}
+
+.actionsRow {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.secretPanel {
+  display: grid;
+  align-content: center;
+}
+
+.secretPanel span {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--muted);
+}
+
+.secretPanel strong {
+  font-size: 1.05rem;
+  word-break: break-word;
+  text-align: left;
+  unicode-bidi: plaintext;
+}
+
+.error {
+  margin: 1rem 0 0;
+  color: var(--danger);
+}
+
+@media (max-width: 860px) {
+  .requestLayout,
+  .requestLayoutSingle,
+  .resetLayout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,151 @@
+.shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  min-height: 100vh;
+  padding: 1.5rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  background:
+    linear-gradient(180deg, rgba(12, 36, 77, 0.9), rgba(5, 15, 33, 0.94)),
+    radial-gradient(circle at top, rgba(98, 200, 255, 0.14), transparent 45%);
+  border-left: 1px solid var(--surface-border);
+  backdrop-filter: blur(22px);
+}
+
+.brand {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+.brandWordmark {
+  display: flex;
+  align-items: center;
+  min-height: 54px;
+}
+
+.brand strong {
+  font-size: 1.55rem;
+  display: block;
+  line-height: 1;
+  letter-spacing: 0.01em;
+}
+
+.brandBubble {
+  width: 54px;
+  height: 54px;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 30% 30%, #dff9ff, #7ed8ff 35%, #2188d7 75%, #0f4f89);
+  box-shadow:
+    inset -8px -10px 20px rgba(0, 0, 0, 0.18),
+    0 10px 22px rgba(69, 180, 255, 0.28);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.navLink,
+.navLinkActive {
+  padding: 0.8rem 0.9rem;
+  border-radius: var(--radius-md);
+  color: var(--muted);
+  transition:
+    background-color 160ms ease,
+    transform 160ms ease,
+    color 160ms ease;
+}
+
+.navLink:hover,
+.navLinkActive {
+  background: rgba(103, 198, 255, 0.12);
+  color: var(--text);
+  transform: translateX(-4px);
+}
+
+.contentWrapper {
+  padding: 1.6rem;
+}
+
+.sidebarFooter {
+  display: grid;
+  gap: 0.7rem;
+  margin-top: 0.85rem;
+}
+
+.userCard {
+  padding: 0.85rem;
+  border-radius: var(--radius-md);
+  background: rgba(78, 171, 234, 0.08);
+  border: 1px solid rgba(121, 205, 255, 0.12);
+}
+
+.userEyebrow {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--primary);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.userCard strong {
+  display: block;
+  margin: 0 0 0.2rem;
+  font-size: 1rem;
+}
+
+.userCard p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.logoutButton {
+  width: 100%;
+  padding: 0.68rem 0.95rem;
+  border: 1px solid rgba(121, 205, 255, 0.16);
+  border-radius: 999px;
+  background: rgba(99, 198, 255, 0.12);
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.main {
+  width: 100%;
+  min-height: calc(100vh - 3.2rem);
+}
+
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+    min-height: auto;
+    padding-bottom: 1rem;
+  }
+
+  .nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .contentWrapper {
+    padding-top: 0;
+  }
+}

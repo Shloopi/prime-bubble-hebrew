@@ -1,0 +1,25 @@
+:root {
+  --bg: #06162f;
+  --bg-accent: #0b2552;
+  --surface: rgba(10, 24, 56, 0.78);
+  --surface-strong: rgba(8, 20, 46, 0.92);
+  --surface-border: rgba(140, 210, 255, 0.18);
+  --surface-soft: rgba(88, 180, 255, 0.08);
+  --text: #edf9ff;
+  --muted: #a2c0dc;
+  --primary: #63c6ff;
+  --primary-strong: #2ea9f5;
+  --success: #5fe3b3;
+  --warning: #ffd470;
+  --danger: #ff8da1;
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+  --radius-lg: 28px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+  --content-width: 1220px;
+  color-scheme: dark;
+  font-family:
+    "Segoe UI",
+    "Trebuchet MS",
+    sans-serif;
+}

@@ -1,0 +1,27 @@
+.page {
+  min-height: 100dvh;
+  max-width: 840px;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 4vh, 2.5rem) 1.5rem;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 1.7rem;
+}
+
+.logoWrap {
+  width: min(100%, 560px);
+  display: grid;
+  justify-items: center;
+}
+
+.logo {
+  display: block;
+  width: min(100%, 440px);
+  height: auto;
+  filter: drop-shadow(0 24px 44px rgba(30, 139, 222, 0.24));
+}
+
+.formWrap {
+  width: min(100%, 470px);
+}

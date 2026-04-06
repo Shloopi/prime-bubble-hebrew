@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(103, 198, 255, 0.78) rgba(5, 22, 46, 0.66);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family:
+    "Segoe UI",
+    "Rubik",
+    "Noto Sans Hebrew",
+    Arial,
+    sans-serif;
+  direction: rtl;
+  text-align: right;
+  background:
+    radial-gradient(circle at top left, rgba(129, 225, 255, 0.18), transparent 30%),
+    radial-gradient(circle at 80% 10%, rgba(45, 162, 255, 0.22), transparent 24%),
+    linear-gradient(180deg, #081528 0%, #05101d 100%);
+  color: var(--text);
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: auto;
+  border-radius: 999px;
+  pointer-events: none;
+  filter: blur(6px);
+  opacity: 0.45;
+}
+
+body::before {
+  width: 280px;
+  height: 280px;
+  top: 8%;
+  right: 6%;
+  background: radial-gradient(circle, rgba(142, 228, 255, 0.25), transparent 70%);
+  animation: float-bubble 12s ease-in-out infinite;
+}
+
+body::after {
+  width: 180px;
+  height: 180px;
+  left: 4%;
+  bottom: 10%;
+  background: radial-gradient(circle, rgba(65, 174, 255, 0.25), transparent 70%);
+  animation: float-bubble 9s ease-in-out infinite reverse;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input,
+textarea,
+select {
+  text-align: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+*::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(5, 22, 46, 0.66);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  border: 2px solid rgba(5, 22, 46, 0.2);
+  background:
+    linear-gradient(180deg, rgba(170, 235, 255, 0.88), rgba(54, 157, 228, 0.88));
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background:
+    linear-gradient(180deg, rgba(196, 243, 255, 0.94), rgba(72, 176, 248, 0.94));
+}
+
+@keyframes float-bubble {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -16px, 0) scale(1.04);
+  }
+}

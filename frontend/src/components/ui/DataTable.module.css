@@ -1,0 +1,22 @@
+.wrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 0.95rem 0.6rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(121, 199, 255, 0.14);
+  vertical-align: top;
+}
+
+.table th {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
