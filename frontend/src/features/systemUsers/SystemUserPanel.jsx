@@ -17,28 +17,6 @@ function SystemUserPanel() {
     <div className={styles.layout}>
       <Card title="יצירת משתמש מערכת" className={styles.composerCard}>
         <div className={styles.composerLayout}>
-          <div className={styles.requestHero}>
-            <span className={styles.eyebrow}>בקשת אישור</span>
-            <h3>פתיחת בקשה למשתמש מערכת מנוהל</h3>
-            <p>
-              משתמשי מערכת נוצרים רק אחרי אישור, לאחר הגשת הבקשה ניתן לראות את הסטטוס ב'בקשות שלי'.
-            </p>
-            <div className={styles.notes}>
-              <span>שימו לב</span>
-              <ul>
-                <li>יש להשתמש בתבנית השם `MTRsysU-XXXX`.</li>
-                <li>יש לשמור על מזהה ייחודי ביחס למשתמשי מערכת קודמים.</li>
-                <li>לא יהיה ניתן להתלגן עם משתמש המערכת למחשבים.</li>
-              </ul>
-            </div>
-            <div className={styles.exampleRow}>
-              {namingExamples.map((example) => (
-                <span key={example} className={styles.exampleChip} dir="ltr">
-                  {example}
-                </span>
-              ))}
-            </div>
-          </div>
 
           <form
             className={styles.formPanel}
@@ -89,7 +67,6 @@ function SystemUserPanel() {
           {action.loading ? (
             <BubbleLoader
               title="שולח בקשה למשתמש מערכת"
-              subtitle="הבקשה נשלחת ותוכל לראות את אנימציית הבועות בזמן ההמתנה."
             />
           ) : action.data?.request ? (
             <div className={styles.credentialPanel}>

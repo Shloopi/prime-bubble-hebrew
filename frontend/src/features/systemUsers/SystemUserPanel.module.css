@@ -12,7 +12,7 @@
 
 .composerLayout {
   display: grid;
-  grid-template-columns: minmax(280px, 0.95fr) minmax(0, 1fr);
+  grid-template-columns: minmax(280px, 19.95fr) minmax(0, 1fr);
   gap: 1rem;
   min-height: 100%;
 }
